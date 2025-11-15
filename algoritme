@@ -1,0 +1,39 @@
+/* the name of algorithme */
+ALGORITHM  Sentence_Analysis
+
+VAR
+/* declaration  the variables */
+ch : CHAR ;
+length , words , vowels : INTEGER ;
+
+BEGIN
+
+            // START ALGO 
+
+
+length:=0;
+words:=1; // words start with 1 because is not ending with space
+vowels:=0;
+
+Write(" write a sentence ending with the point :");
+Read(ch);
+
+WHILE(ch <> '.') DO
+    length := length + 1 ;
+
+    IF(ch =' ') THEN
+    words := words + 1 ;
+    END_IF
+
+    IF(ch in ['a' , 'e' , 'i' , 'o' , 'u' , 'A' , 'E' , 'I' , 'O' , 'U' ]) THEN
+    vowels := vowels + 1 ;
+    END_IF
+    Read(ch);
+END_WHILE
+
+Write(" sentence length:" , length);
+Write(" Number words:",words);
+Write(" Number vowels:",vowels);
+          
+             // END ALGO
+END
